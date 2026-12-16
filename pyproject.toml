@@ -44,6 +44,7 @@ dev = [
 
 [tool.uv]
 exclude-newer = "7 days"
+constraint-dependencies = ["jinja2==3.1.5"]
 
 [project.scripts]
 scylla-check-redirects = "sphinx_scylladb_theme.cli.redirects_check:main"
